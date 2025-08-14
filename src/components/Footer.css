@@ -1,0 +1,26 @@
+/* src/components/Footer.css */
+.footer {
+    background-color: #222; /* Fondo oscuro */
+    color: white; /* Texto blanco */
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 20px;
+    position: relative; /* Cambia a fixed si quieres que siempre esté visible */
+    bottom: 0;
+    width: 100%;
+  }
+  
+  .footer p {
+    margin: 5px 0;
+  }
+  .whatsapp-button {
+    display: inline-block;
+    background-color: #25d366; /* Color oficial de WhatsApp */
+    color: white;
+    padding: 10px 18px;
+    margin-top: 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  
